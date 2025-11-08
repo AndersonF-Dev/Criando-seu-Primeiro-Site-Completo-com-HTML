@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clínica Pet Bem-Estar</title>
+    <link rel="stylesheet" href="css/patrao.css" />
+    <link rel="stylesheet" href="css/contato.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <div class="menu">
+        <img src="./img//logo2.png" alt="Logo da clínica pet bem-estar" />
+
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Sobre.html">Sobre</a></li>
+          <li><a href="Atendimento.html">Atendimento</a></li>
+          <li><a href="Contato.html">Contato</a></li>
+        </ul>
+      </div>
+
+      <div class="main">
+        <div class="header">
+          <div class="textoCabecalho">
+            <h2>Fale conosco</h2>
+          </div>
+        </div>
+
+        <div class="content">
+          <h1>Informações para contato</h1>
+          <div class="informacoes-container">
+            <div class="informacoes">
+              <h2 class="title-infor">Informações para contato</h2>
+              <ul>
+                <li>
+                  <strong>Endereço:</strong> Av. Pet Feliz, 123 — Jardim dos
+                  Bichos, Recife — PE
+                </li>
+                <li><strong>Telefone / WhatsApp:</strong> (81) 98888-1111</li>
+                <li><strong>Telefone fixo:</strong> (81) 99999-0000</li>
+                <li>
+                  <strong>E-mail geral:</strong>
+                  <a
+                    href="mailto:seuemail@dominio.com?subject=Duvida%20sobre%20o%20Produto&body=Ola,%20Gostaria%20de%20saber%20mais%20sobre%20o%20produto%20X."
+                    >Envie-nos um E-mail agora!</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="formulario">
+              <h2 class="title-form">Formulário de contato</h2>
+              <form action="/enviar-dados-do-formulario" method="POST">
+                <h2>Agendamento / Contato Pet</h2>
+
+                <div class="posicao">
+                  <div>
+                    <div>
+                      <label for="nome_tutor" class="required-label"
+                        >Nome do tutor</label
+                      >
+                      <input
+                        type="text"
+                        id="nome_tutor"
+                        name="nome_tutor"
+                        required
+                      />
+                    </div>
+                    <div>
+                      <label for="email_tutor" class="required-label"
+                        >E-mail</label
+                      >
+                      <input
+                        type="email"
+                        id="email_tutor"
+                        name="email_tutor"
+                        required
+                      />
+                    </div>
+                    <div>
+                      <label for="telefone_tutor" class="required-label"
+                        >Telefone / WhatsApp</label
+                      >
+                      <input
+                        type="tel"
+                        id="telefone_tutor"
+                        name="telefone_tutor"
+                        placeholder="(XX) XXXXX-XXXX"
+                        required
+                      />
+                    </div>
+                  </div>
+                  <div>
+                    <div>
+                      <label for="nome_pet">Nome do pet</label>
+                      <input type="text" id="nome_pet" name="nome_pet" />
+                    </div>
+                    <div>
+                      <label for="especie_raca">Espécie / Raça</label>
+                      <input
+                        type="text"
+                        id="especie_raca"
+                        name="especie_raca"
+                      />
+                    </div>
+                    <div>
+                      <label for="assunto" class="required-label"
+                        >Assunto</label
+                      >
+                      <select id="assunto" name="assunto" required>
+                        <option value="" disabled selected>
+                          Selecione o assunto
+                        </option>
+                        <option value="consulta">Consulta</option>
+                        <option value="urgencia">Urgência</option>
+                        <option value="exames">Exames</option>
+                        <option value="internacao">Internação</option>
+                        <option value="outros">Outros</option>
+                      </select>
+                    </div>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="mensagem" class="required-label"
+                    >Mensagem / Descrição do caso</label
+                  >
+                  <textarea
+                    id="mensagem"
+                    name="mensagem"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+
+                <div>
+                  <button type="submit">Enviar</button>
+                  <button type="reset">Limpar</button>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="localizacao-container">
+            <div class="mapa">
+              <h2>Mapa / Localização</h2>
+
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3950.632261871949!2d-34.9046715!3d-8.0367962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x7ab18ff84b1ad69%3A0xba959d4f90080b74!2sParque%20da%20Jaqueira!5e0!3m2!1spt-BR!2sbr!4v1762473929147!5m2!1spt-BR!2sbr"
+                width="400"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+
+              <p>
+                <strong>Observação:</strong> Estacionamento gratuito em frente à
+                clínica (2 vagas) e opção de desembarque rápido na entrada.
+              </p>
+            </div>
+            <div class="redes-sociais">
+              <h2>Redes sociais</h2>
+              <ul>
+                <li>Instagram: @petbemestar_oficial</li>
+                <li>Facebook: /petbemestar</li>
+                <li>YouTube: Pet Bem-Estar TV</li>
+              </ul>
+
+              <h3>Horário de resposta</h3>
+              <ul>
+                <li>E-mails: resposta em até 48 horas em dias úteis.</li>
+                <li>
+                  WhatsApp: respondemos em média em até 2 horas no horário de
+                  atendimento.
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <h2>Nossa clínica</h2>
+        </div>
+
+        <footer>
+          <div class="footer-container">
+            <div class="footer-info">
+              <h3>Clínica Pet Bem-Estar</h3>
+              <p>Cuidando com amor e dedicação dos seus melhores amigos 🐾</p>
+            </div>
+
+            <div class="footer-contato">
+              <h4>Contato</h4>
+              <ul>
+                <li>Rua das Flores, 125 - Centro, São Paulo - SP</li>
+                <li>TEL: (11) 3456-7890</li>
+                <li>E-mail: contato@petbemestar.com.br</li>
+              </ul>
+            </div>
+
+            <div class="footer-horarios">
+              <h4>Horário de Atendimento</h4>
+              <ul>
+                <li>Segunda a Sexta: 8h - 18h</li>
+                <li>Sábado: 8h - 14h</li>
+                <li>Domingos e feriados: Plantão Emergencial</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <p>
+              &copy; 2025 Clínica Pet Bem-Estar — Todos os direitos reservados.
+            </p>
+            <p>Desenvolvido por <a href="#">Anderson Francisco</a></p>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>

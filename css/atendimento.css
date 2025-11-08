@@ -1,0 +1,57 @@
+
+.header {
+  background-image: url(../img/fundo-contato.png);
+  background-repeat: no-repeat;
+  background-position: top right;
+  background-size: cover;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.header .textoCabecalho {
+  width: 400px;
+  font-size: 1.5rem;
+  font-size: clamp(1rem, 3vw, 1.5rem);
+  position: absolute;
+  left: 10%;
+  color: #00404a;
+  font-weight: 900;
+}
+
+.content {
+  background-color: white;
+  height: auto;
+  padding: 20px;
+}
+
+.content .tabela-servicos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-family: "Poppins", sans-serif;
+}
+
+.content .tabela-servicos th,
+.tabela-servicos td {
+  border: 1px solid #e5b98f;
+  padding: 12px;
+  text-align: center;
+}
+
+.content .tabela-servicos th {
+  background-color: #ffefe0;
+  color: #d66d1f;
+  font-weight: bold;
+}
+
+.content .tabela-servicos tr:nth-child(even) {
+  background-color: #fff8f2;
+}
+
+.content .tabela-servicos tr:hover {
+  background-color: #ffe5cc;
+}
+
+

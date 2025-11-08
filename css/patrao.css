@@ -1,0 +1,153 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&display=swap");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #d9d9d2;
+  font-family: "Noto Sans JP", sans-serif;
+  color: #00404a;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+
+}
+
+.wrapper {
+  max-width: 1200px;
+  width: 100%;
+  height: auto;
+  display: flex;
+  margin: 0 auto;
+}
+.main {
+  display: flex;
+  flex-flow: column;
+  width: 85%;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 15%;
+  background-color: #cecec8;
+}
+
+.menu ul {
+  height: auto;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  text-align: center;
+  padding: 0;
+  list-style: none;
+}
+
+.menu ul li a {
+  display: block;
+  width: 110px;
+  padding: 10px;
+  background-color: #ffaa3e;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #00404a;
+  font-weight: 900;
+  text-align: center;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.menu ul li a:hover {
+  background-color: #fc9917;
+  color: #fdfdfd;
+  transform: scale(1.05);
+}
+
+.menu ul li a:hover {
+  background-color: #fc9917;
+  transform: scale(1.05);
+}
+
+.menu img {
+  max-width: 200px;
+  width: 100%;
+  object-fit: contain;
+  height: auto;
+}
+
+/* estilos footer */
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #d9d9d2;
+  padding: 0 10px;
+  overflow: hidden;
+  max-height: 280px;
+}
+
+footer .footer-container {
+  display: flex;
+  color: #00404a;
+  flex-direction: row;
+}
+
+footer .footer-info {
+  flex: 1;
+  color: #00404a;
+  
+}
+
+footer .footer-contato {
+  flex: 1;
+  color: #00404a;
+  padding: 0 10px;
+  border-right: 1px solid #bebebe;
+  border-left: 1px solid #bebebe;
+}
+
+footer .footer-contato ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+ 
+  padding-right: 0px;
+}
+
+footer .footer-contato ul li {
+  font-size: 0.9rem;
+}
+
+footer .footer-horarios {
+  flex: 1;
+  padding: 0 10px;
+}
+
+footer .footer-horarios ul {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+footer .footer-bottom {
+  width: 100%;
+  height: 80px;
+  padding: 0 10px;
+  display: flex;
+  flex: 1;
+  font-size: 0.7rem;
+  justify-content: space-between;
+
+  background-color: aliceblue;
+}
+
+footer .footer-bottom a {
+  color: #e68506;
+  text-decoration: none;
+}
